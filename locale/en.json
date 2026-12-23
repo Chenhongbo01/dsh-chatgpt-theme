@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-ChatGPT-theme",
+    "description": "Gives the DSH Web GUI a ChatGPT desktop look: a monochrome black-and-white palette, a quiet light-gray sidebar, a flat New chat row, a rounded white composer with a black send button, soft gray user bubbles, and a matching dark mode. The palette covers chat, settings, and plugin pages. Turn the plugin off under Plugins to return to the original appearance."
+  }
+}
