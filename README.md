@@ -22,10 +22,16 @@
 
 ## 安装与启用
 
-本插件是本地 bundle，适合用 DSH 的插件管理器安装本地目录。
+本插件是 bundle，可以直接从 GitHub 仓库安装；发布到 npm 后也可以用包名安装。
 
 1. 在 DSH 中打开 **插件**（或让 agent 调用 `plugin_manager`）。
-2. 从 npm 安装：`dsh plugin add dsh-chatgpt-theme`；或选择添加本地插件，指向本目录：`dsh-ChatGPT-theme`。
+2. 选择添加本地/远程插件，或直接用命令行安装 GitHub 仓库：
+
+   ```bash
+   dsh plugin --profile desktop add github:Chenhongbo01/dsh-chatgpt-theme
+   ```
+
+   npm 包发布后，也可用 `dsh plugin add dsh-chatgpt-theme`。
 3. 若页面没有立即变化，刷新页面或重启 Desktop 应用。
 4. 想恢复原样：在 **插件** 中关闭 `dsh-chatgpt-theme` 即可，无需删除包。显示标题仍为 `dsh-ChatGPT-theme`。
 
